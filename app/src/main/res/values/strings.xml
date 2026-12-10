@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Live Watchlist</string>
+
+    <string name="watchlist_title">Watchlist</string>
+    <plurals name="watchlist_subtitle">
+        <item quantity="one">Binance spot · %1$d pair</item>
+        <item quantity="other">Binance spot · %1$d pairs</item>
+    </plurals>
+    <string name="watchlist_header_pair">Pair · 24h range</string>
+    <string name="watchlist_header_price">Last price · 24h change</string>
+    <string name="watchlist_range_loading">24h range loading…</string>
+    <string name="price_direction">Price direction</string>
+
+    <string name="connection_connecting">Connecting</string>
+    <string name="connection_live">Live</string>
+    <string name="connection_reconnecting">Reconnecting</string>
+    <string name="connection_offline">Offline</string>
+    <string name="connection_retry">Retry #%1$d in %2$ds</string>
+    <string name="connection_retry_with_reason">Retry #%1$d in %2$ds · %3$s</string>
+    <string name="connection_offline_detail">%1$s · retrying in %2$ds</string>
+</resources>
